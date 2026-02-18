@@ -1,0 +1,42 @@
+=============== Feb 18, 2026 (CST) ===============
+09:57:38.058710 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+09:57:38.084751 db@open opening
+09:57:38.087030 version@stat F·[] S·0B[] Sc·[]
+09:57:38.088005 db@janitor F·2 G·0
+09:57:38.088005 db@open done T·3.2537ms
+09:57:38.088005 db@close closing
+09:57:38.088005 db@close done T·0s
+=============== Feb 18, 2026 (CST) ===============
+09:57:38.088982 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+09:57:38.088982 version@stat F·[] S·0B[] Sc·[]
+09:57:38.088982 db@open opening
+09:57:38.088982 journal@recovery F·1
+09:57:38.089957 journal@recovery recovering @1
+09:57:38.090937 version@stat F·[] S·0B[] Sc·[]
+09:57:38.096307 db@janitor F·2 G·0
+09:57:38.096307 db@open done T·7.3244ms
+09:57:40.199026 db@close closing
+09:57:40.200305 db@close done T·1.2792ms
+=============== Feb 18, 2026 (CST) ===============
+09:57:40.200305 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+09:57:40.201220 version@stat F·[] S·0B[] Sc·[]
+09:57:40.201220 db@open opening
+09:57:40.201220 journal@recovery F·1
+09:57:40.203172 journal@recovery recovering @2
+09:57:40.205613 memdb@flush created L0@4 N·62 S·1KiB "\x00-\x00..:38,v47":"sys..ata,v2"
+09:57:40.210501 version@stat F·[1] S·1KiB[1KiB] Sc·[0.25]
+09:57:40.221298 db@janitor F·3 G·0
+09:57:40.221298 db@open done T·20.0778ms
+09:57:40.222220 db@close closing
+09:57:40.222220 db@close done T·0s
+=============== Feb 18, 2026 (CST) ===============
+09:57:40.223657 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+09:57:40.226827 version@stat F·[1] S·1KiB[1KiB] Sc·[0.25]
+09:57:40.226827 db@open opening
+09:57:40.228147 journal@recovery F·1
+09:57:40.228147 journal@recovery recovering @5
+09:57:40.271165 version@stat F·[1] S·1KiB[1KiB] Sc·[0.25]
+09:57:40.279342 db@janitor F·3 G·0
+09:57:40.279342 db@open done T·52.5153ms
+09:57:40.284714 db@close closing
+09:57:40.285690 db@close done T·976.7µs
