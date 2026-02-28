@@ -162,7 +162,7 @@ func reliabilitySimpleMain() {
 		return
 	}
 
-	records := iter.GetRecordSet(true)
+	records := iter.GetRecords(true)
 	defer records.Release()
 
 	actualCount := len(records)

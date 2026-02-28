@@ -292,7 +292,7 @@ PowerOutage:
 		return
 	}
 
-	records := iter.GetRecordSet(true)
+	records := iter.GetRecords(true)
 	defer records.Release()
 
 	actualStored := len(records)

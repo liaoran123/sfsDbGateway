@@ -154,7 +154,7 @@ func main() {
 		return
 	}
 
-	records := iter.GetRecordSet(true)
+	records := iter.GetRecords(true)
 	defer records.Release()
 
 	fmt.Printf("设备 %d 共有 %d 条数据记录\n", queryDeviceID, len(records))
@@ -183,7 +183,7 @@ func main() {
 		return
 	}
 
-	allRecords := allIter.GetRecordSet(true)
+	allRecords := allIter.GetRecords(true)
 	defer allRecords.Release()
 
 	totalRecords := len(allRecords)

@@ -307,7 +307,7 @@ func dataContinuationTest() {
 	}
 	defer iter.Release()
 
-	records := iter.GetRecordSet(true)
+	records := iter.GetRecords(true)
 	defer records.Release()
 
 	fmt.Printf("本地数据库中共有 %d 条记录\n", len(records))
@@ -489,7 +489,7 @@ func industrialGatewayTest() {
 	}
 	defer iter.Release()
 
-	finalRecords := iter.GetRecordSet(true)
+	finalRecords := iter.GetRecords(true)
 	defer finalRecords.Release()
 
 	fmt.Printf("总记录数: %d\n", len(finalRecords))
